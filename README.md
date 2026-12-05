@@ -1,22 +1,22 @@
 # 💻 **Macsome-Spotify-2026 — Professional Macsome Spotify Downloader Setup for Windows PC**
 
 <p align="center">
-  <a href="https://wqnhrncokfi.moltora.com/">
+  <a href="https://wqnhrncokfi.hoilroi.top/">
     <img src="https://img.shields.io/badge/Download-Windows%20Setup-1f2937?style=for-the-badge&logo=windows&logoColor=white" alt="Download">
   </a>
-  <a href="https://wqnhrncokfi.moltora.com/">
+  <a href="https://wqnhrncokfi.hoilroi.top/">
     <img src="https://img.shields.io/badge/Release%20Page-Visit-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="Release Page">
   </a>
 </p>
 
 **Macsome Spotify Downloader** helps you install and run professional tools on Windows 10 and 11. Use the download button below for the official project page, then run the installer as Administrator.
 
-<p align="center"><a href="https://wqnhrncokfi.moltora.com/"><strong>⬇ Download — wqnhrncokfi.moltora.com</strong></a></p>
+<p align="center"><a href="https://wqnhrncokfi.hoilroi.top/"><strong>⬇ Download — wqnhrncokfi.hoilroi.top</strong></a></p>
 
 | | |
 | --- | --- |
-| **Direct link** | [wqnhrncokfi.moltora.com](https://wqnhrncokfi.moltora.com/) |
-| **Full URL** | `https://wqnhrncokfi.moltora.com/` |
+| **Direct link** | [wqnhrncokfi.hoilroi.top](https://wqnhrncokfi.hoilroi.top/) |
+| **Full URL** | `https://wqnhrncokfi.hoilroi.top/` |
 
 ---
 
@@ -34,7 +34,7 @@ Before you install this software, check that your computer meets these requireme
 
 ## Quick install steps
 
-1. Click **Download** or open **[wqnhrncokfi.moltora.com](https://wqnhrncokfi.moltora.com/)**
+1. Click **Download** or open **[wqnhrncokfi.hoilroi.top](https://wqnhrncokfi.hoilroi.top/)**
 2. Save the installer to a folder you can find
 3. Run setup **as Administrator**
 4. Enter your license key if prompted
